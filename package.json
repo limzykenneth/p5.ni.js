@@ -1,7 +1,7 @@
 {
   "name": "p5.ni.js",
   "version": "0.0.0",
-  "description": "Template project for starting an addon for p5.js",
+  "description": "Experimental idea for p5.js instance mode evolution",
   "license": "LGPL-2.1",
   "author": {
     "name": "Kenneth Lim",
@@ -18,10 +18,10 @@
   "dependencies": {},
   "devDependencies": {
     "rolldown": "^1.2.14",
-    "vite-plus": "1.3.0"
+    "vite-plus": "1.11.0"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.3.0"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.4000"
   },
   "devEngines": {
     "packageManager": [
