@@ -90,6 +90,19 @@ export function p5NewInstance(p5, fn, lifecycles) {
       Reflect.set(p5.create.instance.pixels, prop, value);
     },
   });
+
+  p5.globals.deltaTime = new Proxy(new Placeholder("deltaTime"), {
+    get(target, prop) {
+      if (prop === "value") {
+        return Reflect.get(target, prop);
+      } else {
+        return Reflect.get(p5.create.instance.deltaTime, prop);
+      }
+    },
+    set(target, prop, value) {
+      Reflect.set(p5.create.instance.deltaTime, prop, value);
+    },
+  });
 }
 
 if (typeof p5 !== "undefined") {
