@@ -1,6 +1,6 @@
 {
   "name": "p5.ni.js",
-  "version": "0.0.0",
+  "version": "0.0.1",
   "description": "Experimental idea for p5.js instance mode evolution",
   "license": "LGPL-2.1",
   "author": {
