@@ -7,6 +7,9 @@
     "name": "Kenneth Lim",
     "email": "limzy.kenneth@gmail.com"
   },
+  "files": [
+    "./dist/*"
+  ],
   "type": "module",
   "exports": {
     ".": "./dist/p5.ni.esm.js"
